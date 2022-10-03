@@ -1,0 +1,9 @@
+Welcome to the Procedural-Terrain-Generation wiki!
+
+#Uses of this generator
+* developers that need a quick and easy terrain generator that is truly procedural, meaning that it quickly generates chucks of terrain around the specified player at runtime.
+* The download already contains a setup scene that will allow the user to journey through the generator using the mouse position and WSAD keys during gameplay.
+
+#How it works
+* The generator uses several iterations of unity's built-in perlin noise function to create hills, mountains and finer details.  It then populates the terrain with layers(terrain ground textures), details (grass) and trees all based on specified slope ranges.  
+* NOTE: Currently, this download does not contain any prefab terrain assets.  It contains folders which you can place your own assets in.  These assets should automatically be used by the generator once they are placed in the correct folder.  However, the generator will still work even without any assets.
