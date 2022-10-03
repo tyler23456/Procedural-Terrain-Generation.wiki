@@ -1,7 +1,7 @@
 Welcome to the Procedural-Terrain-Generation wiki!
 
 #Uses of this generator
-* developers that need a quick and easy terrain generator that is truly procedural, meaning that it quickly generates chucks of terrain around the specified player at runtime.
+* Developers that need a quick and easy terrain generator that is truly procedural, meaning that it quickly generates chucks of terrain around the specified player at runtime.
 * The download already contains a setup scene that will allow the user to journey through the generator using the mouse position and WSAD keys during gameplay.
 
 #How it works
