@@ -8,7 +8,7 @@ Welcome to the Procedural-Terrain-Generation wiki!
 * The generator uses several iterations of unity's built-in perlin noise function to create hills, mountains and finer details.  It then populates the terrain with layers(terrain ground textures), details (grass) and trees all based on specified slope ranges.  
 * NOTE: Currently, this download does not contain any prefab terrain assets.  It contains folders which you can place your own assets in.  These assets should automatically be used by the generator once they are placed in the correct folder.  However, the generator will still work even without any assets.
 
-##The following images is the current version of the terrain generator that is using user assets.
+##The following images are from the current version of the terrain generator that is using user assets.
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic1.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic2.png)
 
