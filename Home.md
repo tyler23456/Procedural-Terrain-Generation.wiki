@@ -18,3 +18,5 @@ Welcome to the Procedural-Terrain-Generation wiki!
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail22.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail23.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail24.png)
+
+##The following videos showcase the generator in action.  The first video generates terrain without any assets, while the second one contains user assets.
