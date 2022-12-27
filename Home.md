@@ -1,5 +1,9 @@
 Welcome to the Procedural-Terrain-Generation wiki!
 
+## Video Demonstration of the Project.
+* [https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s](https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s)
+* [https://www.youtube.com/watch?v=X9jiuh2B890](https://www.youtube.com/watch?v=X9jiuh2B890)
+
 #Uses of this generator
 * Developers that need a quick and easy terrain generator that is truly procedural, meaning that it quickly generates chucks of terrain around the specified player at runtime.
 * The download already contains a setup scene that will allow the user to journey through the generator using the mouse position and WSAD keys during gameplay.
@@ -18,7 +22,3 @@ Welcome to the Procedural-Terrain-Generation wiki!
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail22.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail23.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail24.png)
-
-##The following videos showcase the generator in action.  The first video generates terrain without any assets, while the second one contains user assets.
-* [https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s](https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s)
-* [https://www.youtube.com/watch?v=X9jiuh2B890](https://www.youtube.com/watch?v=X9jiuh2B890)
