@@ -1,5 +1,3 @@
-Welcome to the Procedural-Terrain-Generation wiki!
-
 ## Video Demonstration of the Project.
 * [https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s](https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s)
 * [https://www.youtube.com/watch?v=X9jiuh2B890](https://www.youtube.com/watch?v=X9jiuh2B890)
